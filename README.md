@@ -6,7 +6,7 @@ REST API of [White Label Stock](../white-label-stock-web), a stock system for sm
 
 ## What "white label" means here
 
-**One deployment per brand.** Each customer gets their own instance: their own database, domain, business timezone (`BUSINESS_TIMEZONE`), and their own branding in the web app. The attribution footer stays (see [License](#license)). There is **no multi-tenancy inside one database**, and that is deliberate:
+**One deployment per brand.** Each customer gets their own instance: their own database, domain, business timezone (`BUSINESS_TIMEZONE`), and their own branding in the web app. There is **no multi-tenancy inside one database**, and that is deliberate:
 
 - the target customer is a single small business with a handful of users who all work on the same stock;
 - isolating by instance removes a whole class of bugs (one brand reading another brand's stock) and makes backup, restore and deletion per customer trivial;
@@ -279,4 +279,8 @@ These are deliberate decisions, listed so they are not mistaken for oversights:
 
 ## License
 
-The same terms as the web app ([LICENSE.md](LICENSE.md)): free to use, modify, white-label and sell, keeping the attribution footer on every screen of the web app or any front end built on this API.
+Released under the [MIT License](LICENSE.md), like the web app: free to use, modify, white-label and sell, as long as the copyright and license notice are kept in copies of the code.
+
+### A personal request
+
+Keeping the web app's attribution footer is **not** a license requirement, and you are free to remove it. Still, if this project saved you time or helps your business, I would be grateful if you kept the "Created by..." link to my [LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-nol%C3%AAto-de-ara%C3%BAjo/) in your version (in the web app or any front end built on this API), or credited the work in some other way. It is a small gesture that means a lot to me. Thank you!
